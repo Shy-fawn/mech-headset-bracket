@@ -1,0 +1,10 @@
+{
+  "name": "modular-3dprint-kit",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "openscad-wasm": "0.0.4",
+    "three": "0.188.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "掛勾 01",
+  "scene": "wall",
+  "envelope": [46, 40.5, 70],
+  "printer": { "bed": [220, 220, 250], "nozzle": 0.4, "bridge": 12 },
+  "minWall": 1.2,
+  "density": 1.27,
+  "gloss": [],
+  "supports": [],
+  "allowClash": {},
+  "variants": [["strap_w=30"], ["pin_gap=0.3"]],
+  "palettes": [
+    { "label": "醫療橘", "bg": "#8b8a8c", "roles": { "white": "#cfcdca", "black": "#3a2224", "signal": "#e04a2c" } }
+  ],
+  "bg": "#858b8e"
+}
